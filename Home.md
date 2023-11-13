@@ -7,7 +7,7 @@
 ## FAQs
 
 - [Is the source project free to use?](#is-the-source-project-free-to-use)
-- [How do I save hiscores?](#how-do-i-save-hiscores]
+- [How do I save hiscores?](#how-do-i-save-hiscores)
 
 ---
 
